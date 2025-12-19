@@ -1,0 +1,5 @@
+{
+  "name": "DevArcade",
+  "description": "A 90s arcade-style game platform for developers. Features Bug Blaster, Sprint Kart, and more.",
+  "requestFramePermissions": []
+}
